@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORION crmp — ролевой сервер GTA San Andreas на CRMP 0.3e</title>
+<meta name="description" id="meta-desc" content="Ролевой проект ORION crmp: три сервера, живая экономика, госслужбы с уставами. Скачай лаунчер и начни играть за 10 минут.">
+<meta name="theme-color" content="#0B0E0C">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ORION crmp">
+<meta property="og:title" content="ORION crmp — Живи. Работай. Влияй.">
+<meta property="og:description" content="Ролевой проект на CRMP 0.3e: три сервера, госслужбы, экономика и город, который меняют игроки.">
+<!-- TODO: добавь og:image, когда появится реальная обложка -->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B0E0C'/%3E%3Cg stroke='%237CFF4F' stroke-width='4' fill='none'%3E%3Ccircle cx='32' cy='32' r='17'/%3E%3Cpath d='M32 6v14M32 44v14M6 32h14M44 32h14'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='4' fill='%237CFF4F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"ORION crmp","url":"https://example.com","sameAs":["https://t.me/orion_crmp","https://vk.com/orion_crmp","https://discord.gg/orion-crmp","https://youtube.com/@orion_crmp"]},
+{"@type":"VideoGame","name":"ORION crmp","inLanguage":"ru","gamePlatform":"PC","playMode":"MultiPlayer","operatingSystem":"Windows 10, Windows 11","applicationCategory":"Game","description":"Ролевой проект GTA San Andreas на CRMP 0.3e.","offers":{"@type":"Offer","price":"0","priceCurrency":"RUB"}}]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#app">К содержимому</a>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a class="logo" href="#/" aria-label="ORION crmp — на главную">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
+      <span>ORION<i>·</i><em>crmp</em></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#/start"  data-nav="start">Играть</a>
+      <a href="#/news"   data-nav="news">Новости</a>
+      <a href="#/rules"  data-nav="rules">Правила</a>
+      <a href="#/rules/wiki-new" data-nav="wiki">Вики</a>
+      <a href="#/stats"  data-nav="stats">Рейтинг</a>
+      <a href="#/status" data-nav="status">Статус</a>
+      <a href="#/donate" data-nav="donate">Донат</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="#/download">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>
+        <span class="dl-label">Скачать</span>
+      </a>
+      <button class="burger" id="burger" data-action="menu" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню"></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+    <div class="wrap">
+      <a href="#/start">Играть</a><a href="#/news">Новости</a><a href="#/rules">Правила</a>
+      <a href="#/rules/wiki-new">Вики</a><a href="#/stats">Рейтинг</a><a href="#/status">Статус</a>
+      <a href="#/donate">Донат</a><a href="#/download">Скачать лаунчер</a>
+    </div>
+  </nav>
+</header>
+
+<main id="app" class="app">
+  <noscript>
+    <div class="wrap" style="padding:60px 16px">
+      <h1 class="h-display" style="font-size:28px">Для работы сайта нужен JavaScript</h1>
+      <p class="muted" style="margin-top:12px">Включи JavaScript в браузере. Лаунчер и правила также доступны в нашем Telegram: t.me/orion_crmp.</p>
+    </div>
+  </noscript>
+</main>
+
+<footer class="footer" id="footer"></footer>
+
+<div id="toasts" aria-live="polite" role="status"></div>
+<div id="modal-root" hidden></div>
+
+<div id="cookie" class="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p class="small muted">Мы используем только технические cookie и localStorage — для корзины и настроек. Трекеров нет. <a href="#/privacy">Подробнее</a>.</p>
+  <button class="btn btn-primary btn-sm" data-action="cookie-ok">Понятно</button>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
